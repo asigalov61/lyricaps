@@ -1,0 +1,3 @@
+include lyricaps/README.md
+recursive-include lyricaps/ *
+recursive-include lyricaps/artwork *

@@ -1,0 +1,75 @@
+[build-system]
+requires = ["setuptools>=84.0.0", "wheel", "build"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lyricaps"
+version = "26.12.14"
+description = "Simple, stand-alone Python package for synthetic English songs lyrics captioning"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [
+  { name = "Alex Lev" }
+]
+maintainers = [
+  { name = "Alex Lev" }
+]
+
+dependencies = [
+  "tqdm",
+  "scikit-learn",
+  "scipy",
+  "matplotlib",
+  "numpy",
+  "yake",
+  "vaderSentiment",
+  "nltk"
+]
+
+keywords = [
+  "Lyrics CaptioningI",
+  "Lyrics Describer",
+  "lyricaps",
+  "songs lyrics",
+  "captions",
+  "lyrics",
+  "English Songs",
+  "music information retrieval",
+  "MIR"
+]
+
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Education",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.8",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Multimedia :: Sound/Audio",
+  "Topic :: Multimedia :: Sound/Audio :: MIDI",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+  "Environment :: Console",
+  "Natural Language :: English",
+  "Typing :: Typed"
+]
+
+requires-python = ">=3.8"
+
+[project.readme]
+file = "lyricaps/README.md"
+content-type = "text/markdown"
+
+[project.urls]
+Homepage = "https://github.com/asigalov61/lyricaps"
+SoundCloud = "https://soundcloud.com/aleksandr-sigalov-61/"
+Documentation = "https://github.com/asigalov61/lyricaps"
+Issues = "https://github.com/asigalov61/lyricaps/issues"
+Discussions = "https://github.com/asigalov61/lyricaps/discussions"
+Dataset = "https://huggingface.co/datasets/projectlosangeles/Discover-MIDI-Dataset"
