@@ -1,6 +1,8 @@
 # lyricaps
 ## Simple, stand-alone Python package for synthetic English songs lyrics captioning
 
+<img width="1536" height="1024" alt="lyricaps" src="https://github.com/user-attachments/assets/3e401c5e-69fe-4a5b-8338-c381e71636b9" />
+
 ***
 
 ## Installation
